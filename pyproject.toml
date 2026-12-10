@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11,<3.14"
 license = { text = "MIT" }
 dependencies = [
-    "crewai==1.15.6",
+    "crewai==1.15.50",
     "pydantic>=2.9",
 ]
 
